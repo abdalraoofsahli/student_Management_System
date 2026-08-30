@@ -1,6 +1,7 @@
 package org.example;
-import ProfessorVerwaltung.AddProfessor;
-import studentenVerwaltung.AddStudent;
+import professorsmanagment.AddProfessor;
+import coursemanagment.AddCourse;
+import service.StudentService;
 
 import java.util.Scanner;
 
@@ -9,15 +10,17 @@ public class Main {
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
-        AddStudent addStudent = new AddStudent();
+        StudentService addStudent = new StudentService();
         AddProfessor addProfessor = new AddProfessor();
+        AddCourse addKurs = new AddCourse();
 
         System.out.println("Wähle bitte deinen Service aus:");
         System.out.println("1. Studenten Verwaltung");
         System.out.println("2. Professoren Verwaltung");
-        System.out.println("3. Anzahl der Professor und der Studenten Anzeigen");
+        System.out.println("3. Kurse Verwaltung");
+        System.out.println("4. Anzahl der Professor und der Studenten Anzeigen");
 
-        int choice = sc.nextInt();
+        int choice = sc.nextInt();   //f8 , Controller
         sc.nextLine(); // wichtig nach nextInt()
 
         if (choice == 1) {
@@ -36,7 +39,6 @@ public class Main {
             }
         }
         if (choice == 2) {
-            int choice1 = sc.nextInt();
             System.out.println("1. Professoren Hinzufügen");
             System.out.println("2. Professor Löschen");
             //TODO
@@ -44,8 +46,23 @@ public class Main {
             //TODO
             System.out.println("4. Anzahl der Professor Anzeigen");
             //TODO
+            int choice1 = sc.nextInt();
             if(choice1 == 1) {
                 addProfessor.addProfessor(sc);
+            }
+        }
+
+        if (choice == 3) {
+            System.out.println("1. Ein Kurs Hinzufügen");
+            System.out.println("2. Ein Kurs Löschen");
+            //TODO
+            System.out.println("3. Professor Suchen");
+            //TODO
+            System.out.println("4. Anzahl der Professor Anzeigen");
+            //TODO
+            int choice1 = sc.nextInt();
+            if(choice1 == 1) {
+                addKurs.addKurs(sc);
             }
         }
     }

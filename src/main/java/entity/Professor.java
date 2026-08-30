@@ -1,8 +1,10 @@
-package ProfessorVerwaltung;
+package entity;
+
+import professorsmanagment.ProfessorsInterface;
 
 import java.time.LocalDate;
 
-public class Professor implements ProfessorInterface {
+public class Professor implements ProfessorsInterface {
     private int id;
     private String firstName;
     private String lastName;

@@ -1,14 +1,23 @@
-package studentenVerwaltung;
-import Factory.PersonFactory;
+package service;
+import factory.PersonFactory;
+import entity.Student;
+import repo.StudentRepo;
+import studentsmanagment.StudentInterface;
 
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
 
-public class AddStudent {
+public class StudentService {
 
     private List<StudentInterface> students = new ArrayList<>();
+
+    private StudentRepo studentRepo;
+
+    public StudentService() {
+        studentRepo = new StudentRepo();
+    }
 
     public void addStudent(Scanner sc) {
 
@@ -56,4 +65,10 @@ public class AddStudent {
 
         System.out.println("Student wurde hinzugefügt: " + student.getFullName());
     }
+
+
+    public Student getStudentById(int id) {
+        return studentRepo.get(id);
+    }
+
 }

@@ -1,9 +1,9 @@
-package Factory;
+package factory;
 
-import studentenVerwaltung.StudentInterface;
-import studentenVerwaltung.Student;
-import ProfessorVerwaltung.ProfessorInterface;
-import ProfessorVerwaltung.Professor;
+import studentsmanagment.StudentInterface;
+import entity.Student;
+import professorsmanagment.ProfessorsInterface;
+import entity.Professor;
 import java.time.LocalDate;
 
 public class PersonFactory {
@@ -14,8 +14,8 @@ public class PersonFactory {
         return new Student(id, firstName, lastName, email, gender, nationality, address, birthDate, phoneNumber);
     }
 
-    public static ProfessorInterface crateProfessor (int id, String firstName, String lastName, String email,
-    String gender, String nationality, String address,
-    LocalDate birthDate, String phoneNumber, double salary , String subject) {
+    public static ProfessorsInterface crateProfessor (int id, String firstName, String lastName, String email,
+                                                      String gender, String nationality, String address,
+                                                      LocalDate birthDate, String phoneNumber, double salary , String subject) {
         return new Professor(id, firstName, lastName, email, gender, nationality, address, birthDate, phoneNumber, salary, subject);   }
 }

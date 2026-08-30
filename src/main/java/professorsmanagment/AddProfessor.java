@@ -1,6 +1,6 @@
-package ProfessorVerwaltung;
+package professorsmanagment;
 
-import Factory.PersonFactory;
+import factory.PersonFactory;
 
 import java.time.LocalDate;
 import java.util.ArrayList;
@@ -8,7 +8,7 @@ import java.util.List;
 import java.util.Scanner;
 
 public class AddProfessor {
-    private List<ProfessorInterface> Professor =  new ArrayList<>();
+    private List<ProfessorsInterface> Professor =  new ArrayList<>();
     public void addProfessor(Scanner sc){
 
         System.out.print("ID: ");
@@ -45,7 +45,7 @@ public class AddProfessor {
         System.out.println("Subject");
         String subject = sc.nextLine();
 
-        ProfessorInterface professor = PersonFactory.crateProfessor(
+        ProfessorsInterface professor = PersonFactory.crateProfessor(
                 id,
                 firstName,
                 lastName,

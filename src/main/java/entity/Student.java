@@ -1,4 +1,6 @@
-package studentenVerwaltung;
+package entity;
+import studentsmanagment.StudentInterface;
+
 import java.time.LocalDate;
 
 public class Student implements StudentInterface {

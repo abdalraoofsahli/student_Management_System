@@ -1,4 +1,4 @@
-package studentenVerwaltung;
+package studentsmanagment;
 
 public interface StudentInterface {
     int getId();
